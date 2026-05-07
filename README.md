@@ -6,4 +6,3 @@ Hi 👋, I'm Urwa Abbasi
 
 📫 How to reach me: urwaabasi049@gmail.com
 
-⚡ Fun fact: I wanted to become a computer geek... but now that I am, I think being human was just fine! 💻🤯😅
